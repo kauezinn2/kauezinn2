@@ -1,126 +1,123 @@
-
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:7C3AED,100:F97316&height=180&section=header&text=Kau%C3%AA%20Campanari%20Pansani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:10B981,100:06B6D4&height=180&section=header&text=Kau%C3%AA%20Campanari%20Pansani&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />
 
-  <h3>Software Developer | AI & Automation</h3>
+  <h3>Desenvolvedor de Software em Formação</h3>
 
-  <p>Construindo soluções inteligentes. Automatizando possibilidades.</p>
+  <p>Transformando ideias em soluções inteligentes.</p>
 
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Automation-F97316?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software_Development-18181B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCO-Intelig%C3%AAncia%20Artificial-10B981?style=for-the-badge&labelColor=09090F" />
+  <img src="https://img.shields.io/badge/FOCO-Automa%C3%A7%C3%A3o-06B6D4?style=for-the-badge&labelColor=09090F" />
 
 </div>
 
-## 👨‍💻 Sobre mim
+## ✨ Sobre mim
 
-Sou estudante de **Desenvolvimento de Software no SENAI**, com foco em **Inteligência Artificial e Automação** e uma visão empreendedora sobre tecnologia.
+Sou estudante de **Desenvolvimento de Software no SENAI**, apaixonado por tecnologia, inovação e empreendedorismo.
 
-Meu interesse está na construção de soluções que conectam software, agentes inteligentes e automação de processos para resolver problemas reais.
+Atualmente, direciono meus estudos e projetos para as áreas de **Inteligência Artificial e Automação**, explorando novas formas de integrar sistemas, automatizar processos e desenvolver aplicações inteligentes.
 
-Busco evoluir constantemente como desenvolvedor, participar de projetos inovadores e transformar ideias em produtos digitais que gerem valor para pessoas e empresas.
+Tenho interesse especial na criação de agentes de IA, integração de APIs e desenvolvimento de soluções que simplifiquem tarefas do cotidiano e aumentem a produtividade das empresas.
 
-Acredito que o futuro da tecnologia está na capacidade de unir inteligência, eficiência e inovação.
+Com uma visão técnica e empreendedora, busco transformar ideias em produtos digitais que resolvam problemas reais, unindo desenvolvimento de software, criatividade e estratégia de negócio.
 
-## 🎯 Áreas de foco
-
-| Inteligência Artificial | Automação |
-| :--- | :--- |
-| Agentes de IA | Automação de processos |
-| Modelos de linguagem (LLMs) | Workflows inteligentes |
-| Engenharia de prompts | Integração de APIs |
-| Aplicações inteligentes | Webhooks e integrações |
-| IA aplicada a negócios | Automação empresarial |
-
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-  <h4>Programming Languages</h4>
+  <h4>Linguagens de programação</h4>
   <img src="https://skillicons.dev/icons?i=py,js,ts&theme=dark" />
 
-  <h4>Software Development</h4>
+  <h4>Desenvolvimento de aplicações</h4>
   <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express&theme=dark" />
 
-  <h4>Database & Infrastructure</h4>
+  <h4>Banco de dados e infraestrutura</h4>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,vercel&theme=dark" />
 
-  <h4>AI & Automation</h4>
+  <h4>Inteligência Artificial e Automação</h4>
 
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-18181B?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Webhooks-F97316?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/n8n-10B981?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-09090F?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/APIs_REST-10B981?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Webhooks-06B6D4?style=for-the-badge" />
 
-  <h4>Development Tools</h4>
+  <h4>Ferramentas de desenvolvimento</h4>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
+
+  <p><sub>Tecnologias que utilizo em meus projetos e estudos.</sub></p>
 
 </div>
 
-## 🚀 Featured Projects
+## 🎯 Áreas de interesse e aprendizado
 
-### Minha Vida — Personal Management System
+- 🧠 **Inteligência Artificial:** desenvolvimento de agentes inteligentes, modelos de linguagem e aplicações de IA.
+- ⚡ **Automação:** criação de fluxos automatizados, integração de sistemas e otimização de processos.
+- 🔗 **Integração de sistemas:** comunicação entre aplicações por meio de APIs e Webhooks.
+- 💻 **Desenvolvimento de Software:** construção de aplicações modernas, funcionais e escaláveis.
+- 🚀 **Empreendedorismo:** criação de produtos digitais e soluções tecnológicas aplicadas aos negócios.
 
-![Status](https://img.shields.io/badge/Status-Em_desenvolvimento-F97316?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Personal_Project-7C3AED?style=flat-square)
+## 🚀 Projetos em destaque
 
-Aplicação de gerenciamento pessoal desenvolvida para centralizar diferentes áreas da vida em uma única plataforma.
+### 📱 Minha Vida
+
+<img src="https://img.shields.io/badge/STATUS-Em%20desenvolvimento-10B981?style=flat-square&labelColor=09090F" />
+<img src="https://img.shields.io/badge/PROJETO-Pessoal-06B6D4?style=flat-square&labelColor=09090F" />
+
+Aplicação de gerenciamento pessoal criada com o objetivo de centralizar diferentes áreas da vida em uma única plataforma, proporcionando mais organização e autonomia no dia a dia.
 
 **Principais funcionalidades:**
 
-- Gerenciamento de finanças pessoais.
+- Gerenciamento financeiro e controle de despesas.
 - Organização de tarefas e compromissos.
-- Acompanhamento de metas pessoais e financeiras.
-- Gerenciamento de treinos.
-- Centralização de informações pessoais.
-- Interface responsiva e integração com banco de dados.
-
-**Tecnologias e infraestrutura:**
-
-<img src="https://skillicons.dev/icons?i=supabase,postgres,vercel&theme=dark" />
+- Planejamento e acompanhamento de metas.
+- Gerenciamento de treinos e saúde.
+- Armazenamento e sincronização de dados na nuvem.
 
 <a href="https://github.com/kauezinn2/app_vida">
-  <img src="https://img.shields.io/badge/View_Repository-18181B?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Conhecer%20o%20projeto-10B981?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 ## 📚 Atualmente estudando
 
-- Desenvolvimento de agentes autônomos de IA.
-- Integração de modelos de linguagem.
-- Arquitetura de sistemas inteligentes.
-- Automação avançada com n8n.
-- Desenvolvimento de produtos digitais.
-- Aplicação de inteligência artificial em negócios.
+- Desenvolvimento de agentes de Inteligência Artificial.
+- Integração de grandes modelos de linguagem (LLMs).
+- Engenharia de prompts.
+- Automação de processos com n8n e Python.
+- Desenvolvimento de soluções inteligentes para empresas.
 
-## 📊 GitHub Analytics
+## 📊 Meu GitHub
 
 <div align="center">
 
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kauezinn2&theme=radical" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kauezinn2&theme=radical" />
+  <p>
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kauezinn2&theme=github_dark" />
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kauezinn2&theme=github_dark" />
+  </p>
 
-  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kauezinn2&theme=radical" />
+  <p><sub>Estatísticas baseadas na atividade e nos repositórios públicos do GitHub.</sub></p>
 
 </div>
 
-## 🤝 Connect with me
+## 🤝 Vamos nos conectar?
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/kau%C3%AA-campanari-pansani-84720834b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Kau%C3%AA%20Campanari-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <p>Estou aberto a novas conexões, oportunidades profissionais e projetos que envolvam tecnologia, inteligência artificial e automação.</p>
 
-  <a href="https://www.instagram.com/kauecampanari/">
-    <img src="https://img.shields.io/badge/Instagram-%40kauecampanari-F97316?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <p>
+    <a href="https://www.linkedin.com/in/kau%C3%AA-campanari-pansani-84720834b/">
+      <img src="https://img.shields.io/badge/LinkedIn-Kau%C3%AA%20Campanari-10B981?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="https://www.instagram.com/kauecampanari/">
+      <img src="https://img.shields.io/badge/Instagram-%40kauecampanari-06B6D4?style=for-the-badge&logo=instagram&logoColor=white" />
+    </a>
+  </p>
 
-  <br/><br/>
+  <br/>
 
-  <i>Think intelligently. Build with purpose. Automate the future.</i>
+  <i>Aprender continuamente. Construir com propósito. Automatizar com inteligência.</i>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:7C3AED,100:F97316&height=100&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:10B981,100:06B6D4&height=100&section=footer" />
 
 </div>
